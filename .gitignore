@@ -1,0 +1,18 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/CleanArch_WebAPI/config
+/.vs/CleanArch_WebAPI/DesignTimeBuild
+/.vs/CleanArch_WebAPI/FileContentIndex
+/.vs
+/CleanArch_WebAPI.Api/bin/Debug/net8.0
+/CleanArch_WebAPI.Api/obj
+/CleanArch_WebAPI.Application/bin/Debug/net8.0
+/CleanArch_WebAPI.Application/obj
+/CleanArch_WebAPI.Domain/bin/Debug/net8.0
+/CleanArch_WebAPI.Domain/obj
+/CleanArch_WebAPI.Infrastructure/bin/Debug/net8.0
+/CleanArch_WebAPI.Infrastructure/obj
+/CleanArch_WebAPI.Persistence/bin/Debug/net8.0
+/CleanArch_WebAPI.Persistence/obj

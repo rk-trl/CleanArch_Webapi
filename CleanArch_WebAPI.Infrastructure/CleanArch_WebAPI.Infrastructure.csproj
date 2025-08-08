@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CleanArch_WebAPI.Application\CleanArch_WebAPI.Application.csproj" />
+    <ProjectReference Include="..\CleanArch_WebAPI.Domain\CleanArch_WebAPI.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="EmailService\" />
+    <Folder Include="FileFolderService\" />
+    <Folder Include="APIClients\" />
+  </ItemGroup>
+
+</Project>
